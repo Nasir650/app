@@ -77,4 +77,11 @@ agenthub/agents/youtube/db
 .cache/
 
 # Mobile development
-android-sdk/ 
+android-sdk/
+
+# PHP
+*.log
+.env.php
+vendor/
+composer.phar
+composer.lock
